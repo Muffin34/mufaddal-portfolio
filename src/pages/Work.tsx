@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ArrowDown, Search, Award } from "lucide-react";
 import { Link } from "react-router-dom";
 import work from "../content/work.json";
+import InteractiveDemo from "../components/InteractiveDemo";
 import {
   Header,
   Footer,
@@ -28,26 +29,26 @@ export default function Work() {
       <Header />
       <main id="main">
         <section className="work-intro wrap">
-          <p className="eyebrow">The film library</p>
+          <p className="eyebrow">The work library</p>
           <h1>
             Ideas, in motion<span>.</span>
           </h1>
           <div>
             <p>
               Product stories. Learning journeys. Brand moments.
-              <br />A collection of films, made from brief to final frame.
+              <br />Films and interactive experiences, from story to delivery.
             </p>
             <a
               className="round-link"
               href="#learning"
-              aria-label="Browse films"
+              aria-label="Browse learning projects"
             >
               <ArrowDown />
             </a>
           </div>
-          <nav className="work-jumps" aria-label="Video sections">
+          <nav className="work-jumps" aria-label="Work sections">
             <a href="#learning">
-              AI learning videos <span>{work.elearningVideos.length}</span>
+              AI learning <span>{work.elearningVideos.length} films{work.interactiveDemo?.enabled ? " + 1 demo" : ""}</span>
             </a>
             <a href="#broadcast">
               Broadcast & promo videos <span>{work.promoVideos.length}</span>
@@ -58,13 +59,15 @@ export default function Work() {
         <section id="learning" className="section wrap work-section">
           <SectionHeading
             number="01"
-            label="AI learning videos"
+            label="AI learning"
             title="A story for every learner."
           >
             <Link to="/#awards" className="award-inline">
               <Award size={18} /> 2 Telly Award-winning pieces
             </Link>
           </SectionHeading>
+          <InteractiveDemo demo={work.interactiveDemo} />
+          <h3 className="learning-films-heading">AI learning videos</h3>
           <p className="library-intro">{work.elearningIntro}</p>
           <details className="workflow-disclosure">
             <summary>

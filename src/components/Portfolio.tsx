@@ -241,9 +241,11 @@ export function Modal({
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
     const overflow = document.body.style.overflow;
-    ref.current?.showModal();
+    const dialog = ref.current;
+    dialog?.showModal();
     document.body.style.overflow = "hidden";
     return () => {
+      dialog?.close();
       document.body.style.overflow = overflow;
       previous?.focus();
     };
@@ -262,7 +264,6 @@ export function Modal({
         <div className="dialog-heading">
           <h2>{title}</h2>
           <button
-            autoFocus
             className="icon-button"
             onClick={onClose}
             aria-label="Close dialog"

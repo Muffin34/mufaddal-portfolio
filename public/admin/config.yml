@@ -230,6 +230,22 @@ collections:
         format: "json"
         fields:
           - { label: "AI E-Learning Page Intro", name: "elearningIntro", widget: "text" }
+          - label: "Interactive Learning Demo"
+            name: "interactiveDemo"
+            widget: "object"
+            required: false
+            collapsed: true
+            summary: "{{fields.title}}"
+            hint: "Featured above the learning videos. Keep the live demo hosted at its own HTTPS address; changes there appear automatically in the viewer."
+            fields:
+              - { label: "Show Demo", name: "enabled", widget: "boolean", default: false }
+              - { label: "Project Title", name: "title", widget: "string" }
+              - { label: "Project Label", name: "label", widget: "string", hint: "Example: Interactive E-Learning Prototype" }
+              - { label: "Live Demo URL", name: "url", widget: "string", pattern: ['^https://[^\s]+$', "Enter a full HTTPS URL."] }
+              - { label: "Preview Screenshot", name: "image", widget: "image", choose_url: true }
+              - { label: "Screenshot Description", name: "imageAlt", widget: "string" }
+              - { label: "Project Brief", name: "description", widget: "text", hint: "Describe the learning experience. Include only confirmed contributions and outcomes." }
+              - { label: "Highlights", name: "highlights", widget: "list", field: { label: "Highlight", name: "highlight", widget: "string" } }
           - { label: "Broadcast / Promo Placeholder Copy", name: "promoIntro", widget: "text", hint: "This is a future-work placeholder until real broadcast/promo videos are uploaded." }
           - label: "Featured Case Studies"
             name: "caseStudies"
