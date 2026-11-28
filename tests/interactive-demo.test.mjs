@@ -50,6 +50,15 @@ test('disabled, absent, or unsafe CMS demo does not render', () => {
   }
 });
 
+test('credits creative production and UI design without claiming development', () => {
+  const markup = renderToStaticMarkup(createElement(InteractiveDemo, { demo: work.interactiveDemo }));
+  assert.match(markup, /not software development/);
+  for (const contribution of ['scripting', 'storyboards', 'narrative development', 'shot creation', 'Gen AI visuals', 'voiceover', 'video', 'UI design', 'visual effects']) {
+    assert.ok(markup.includes(contribution), `Missing contribution: ${contribution}`);
+  }
+  assert.equal(work.interactiveDemo.highlights.length, 3);
+});
+
 test('viewer keeps its close control and external fallback alongside a sandboxed course', () => {
   const markup = renderToStaticMarkup(createElement(DemoViewer, { demo: work.interactiveDemo, onClose() {} }));
   assert.match(markup, /<dialog/);

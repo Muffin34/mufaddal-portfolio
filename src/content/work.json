@@ -6,8 +6,12 @@
     "url": "https://beamish-narwhal-799130.netlify.app/",
     "image": "/uploads/hostile-fire-events-preview.jpg",
     "imageAlt": "Hostile Fire Events course opening screen with Start course and the Watch the scene, Make the call, and Learn from it stages",
-    "description": "A scenario-led learning experience that puts the learner inside the story. Video sequences lead into decisions, consequence-based feedback, and opportunities to try again, followed by a knowledge check and an after-action review.",
-    "highlights": ["Branching decisions", "Consequence-based feedback", "Knowledge check & review"]
+    "description": "I shaped the story, visuals and sound for this interactive learning prototype. My contribution covered creative production and UI design, not software development.",
+    "highlights": [
+      "Story & pre-production: scripting, storyboards and narrative development.",
+      "Production: shot creation, Gen AI visuals, voiceover, video and UI design.",
+      "Post-production: visual effects and finishing."
+    ]
   },
   "elearningVideos": [
     { "id": "Ena5dp9hprE", "title": "Professional Communication Skills", "module": "JCOM-40246", "category": "Communication" },
