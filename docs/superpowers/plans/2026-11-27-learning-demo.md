@@ -15,7 +15,7 @@
 - [x] Add editable content, screenshot, CMS fields, preview, and on-demand viewer.
 - [x] Test rendered preview/viewer contracts; run build and lint.
 - [x] Check desktop/mobile layout, embedded interaction, close/focus behavior, and external link in the browser.
-- [ ] Review changes, commit and push, then verify the published Netlify page.
+- [x] Review changes, commit and push, then verify the published Netlify page.
 
 ## Review Focus
 - Remote course failure: external link remains available; a slow load cannot trap users.
@@ -34,3 +34,4 @@ Run `node --test tests/interactive-demo.test.mjs`, `corepack pnpm build`, and `c
 - Retested close and Escape: focus returns to Launch demo; no iframe remains. Existing video dialog focus restoration also passes.
 - No page overflow at 320px, 390px, or desktop. The external course itself remains desktop-oriented; a separate-tab option is always visible.
 - Independent review was unavailable due to agent usage limits. Completed a direct code review; final build and live deployment checks remain the publication gate.
+- Published feature commit 1cfa6dd on 2026-11-29. Netlify served matching app-BQLFwlsP.js and app-CkrsXqwr.css assets. Live course playback reached readyState 4 and 7 seconds; closing removed the iframe and restored Launch demo focus. Preview loaded at its original 1254px width.
