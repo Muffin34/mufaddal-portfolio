@@ -54,3 +54,18 @@ do not force-push or discard later content edits.
 6. Check desktop/mobile layouts, images, navigation, filters, dialogs, demo,
    reduced-motion and resume link. Do not submit the contact form.
 7. Commit/push, verify the live deployment, and record results.
+
+## Verified 15 December 2026
+
+Published `30db18a` to the production site. Lint, build and all 10 content
+and rendering tests passed. The browser checks passed on the production
+preview and Netlify (home at 320, 390, 768, 1280 and 1440px; work at 390
+and 1440px). No horizontal overflow, broken images or page errors observed.
+Both featured players advanced, the embedded course loaded, and all ten
+gallery images opened. The live one-page PDF matched the generated copy.
+The contact form was not submitted.
+
+Regenerate the committed PDF after experience changes with
+`python scripts/build_resume.py` on Windows with Arial and ReportLab.
+Run the browser checks with Edge and Playwright installed:
+`node tests/browser-check.mjs https://mufaddalkachwala.netlify.app`.

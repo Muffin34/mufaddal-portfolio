@@ -194,7 +194,9 @@ try {
     .locator(".image-gallery button")
     .first()
     .click();
-  assert.ok(await page.getByRole("dialog").locator("img").isVisible());
+  const enlargedImage = page.getByRole("dialog").locator("img");
+  await enlargedImage.evaluate((image) => image.decode());
+  assert.ok(await enlargedImage.isVisible());
   await page.keyboard.press("Escape");
   await page.screenshot({
     path: resolve(output, "cgi-expanded.jpg"),
