@@ -1,5 +1,11 @@
 # Portfolio redesign checkpoint
 
+December 2026: see [AI-powered motion designer refresh](docs/ai-designer-refresh.md).
+The last version before the shared home and work layout is preserved at
+`checkpoint/before-ai-designer-2026-12-15` (`79278e8`).
+
+## October 2026 archive
+
 The latest published site is preserved at Git tag `checkpoint/live-before-redesign-2026-10-23`, commit `d316dff`. The earlier local baseline is also preserved as `checkpoint/pre-redesign-2026-10-23`, commit `f9e04dc`.
 
 The redesign retains the JSON content sources, Decap CMS, Identity recovery redirect, resume, contact service, video IDs, award source links and CGI galleries. The four lower-priority learning films remain last in the library.

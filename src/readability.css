@@ -1,0 +1,355 @@
+/* Shared reading scale for the homepage, library and project details. */
+:root {
+  background: #fbfcfd;
+  color: #20282b;
+  --ink: #20282b;
+  --muted: #526169;
+  --line: #d8e0e3;
+}
+body {
+  background: linear-gradient(
+    120deg,
+    #fbfcfd,
+    #f4f8f7 45%,
+    #f1f4fa 75%,
+    #fbfcfd
+  );
+  background-size: 220% 220%;
+}
+p {
+  line-height: 1.65;
+}
+summary {
+  outline-offset: 5px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+.wrap {
+  width: min(1200px, calc(100% - 80px));
+}
+.section {
+  padding-block: 72px;
+}
+.eyebrow {
+  font-size: 13px;
+  text-transform: none;
+}
+.section-heading {
+  margin-bottom: 28px;
+  gap: 28px;
+}
+.section-heading h2 {
+  font-size: 32px;
+  margin-top: 10px;
+}
+.section-intro {
+  font-size: 15px;
+  max-width: 370px;
+}
+.button {
+  font-size: 14px;
+  min-height: 44px;
+  padding: 13px 20px;
+}
+.button:hover {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+.text-link {
+  font-size: 14px;
+}
+.header-inner {
+  width: min(1200px, calc(100% - 80px));
+  min-height: 72px;
+}
+.wordmark {
+  min-height: 44px;
+}
+.main-nav {
+  gap: 26px;
+}
+.main-nav a {
+  font-size: 14px;
+}
+.main-nav .nav-contact:hover {
+  color: white;
+  background: var(--teal);
+}
+.motion-toggle {
+  height: 44px;
+  width: 44px;
+}
+.availability {
+  font-size: 12px;
+}
+.film-caption h3 {
+  font-size: 18px;
+}
+.film-category,
+.film-watch {
+  font-size: 12px;
+}
+.film-image {
+  aspect-ratio: 16/9;
+}
+.cgi-caption .eyebrow,
+.cgi-caption > p:last-child {
+  font-size: 13px;
+}
+.case-columns p:not(.eyebrow),
+.case-columns li,
+.pipeline p,
+.case-footer {
+  font-size: 15px;
+}
+.case-columns {
+  gap: 40px;
+}
+.cgi-details {
+  padding-block: 28px;
+}
+.experience-row summary strong {
+  font-size: 17px;
+}
+.experience-row summary > span:first-child > span {
+  font-size: 14px;
+}
+.experience-period {
+  font-size: 13px;
+}
+.experience-row ul {
+  font-size: 15px;
+}
+.experience-row li + li {
+  margin-top: 6px;
+}
+.toolkit > div > span {
+  font-size: 14px;
+}
+.education > p:not(.eyebrow) {
+  font-size: 13px;
+}
+.contact-form label,
+.form-bottom p {
+  font-size: 13px;
+}
+.contact-form input,
+.contact-form textarea {
+  font-size: 16px;
+}
+.contact-meta p,
+.contact-grid > div > .text-link {
+  font-size: 14px;
+}
+.site-footer {
+  font-size: 12px;
+}
+.work-intro {
+  padding-block: 42px 25px;
+}
+.work-intro h1 {
+  font-size: 42px;
+  margin-top: 14px;
+}
+.section.work-section {
+  padding-top: 32px;
+}
+.work-section .interactive-demo {
+  padding-top: 6px;
+  scroll-margin-top: 0;
+}
+.experience-row ul,
+.case-columns ol {
+  list-style: revert;
+}
+.work-intro > div {
+  margin-top: 18px;
+}
+.work-jumps {
+  margin-top: 22px;
+  gap: 22px;
+}
+.work-jumps a {
+  font-size: 14px;
+}
+.work-jumps span {
+  font-size: 12px;
+}
+.library-intro {
+  font-size: 16px;
+}
+.award-inline {
+  font-size: 13px;
+}
+.workflow-disclosure summary {
+  font-size: 15px;
+}
+.workflow-disclosure summary > span {
+  font-size: 13px;
+}
+.workflow-grid h3 {
+  font-size: 17px;
+}
+.workflow-grid p {
+  font-size: 14px;
+}
+.filter-tabs button {
+  font-size: 14px;
+  min-height: 44px;
+}
+.search-field input {
+  font-size: 16px;
+}
+.results-count {
+  font-size: 13px;
+}
+.library-grid .film-caption h3 {
+  font-size: 16px;
+}
+.work-cta h2 {
+  font-size: 32px;
+}
+.demo-summary > p:not(.demo-label) {
+  font-size: 16px;
+}
+.demo-highlights {
+  font-size: 14px;
+}
+.demo-highlights li {
+  align-items: flex-start;
+  line-height: 1.65;
+}
+.demo-highlights svg {
+  margin-top: 4px;
+}
+@media (max-width: 1050px) {
+  .wordmark-name {
+    display: none;
+  }
+  .main-nav {
+    gap: 14px;
+  }
+  .header-inner {
+    gap: 14px;
+  }
+}
+@media (max-width: 850px) {
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    background: #fbfcfd;
+    border-bottom: 1px solid var(--line);
+    padding: 20px;
+    max-height: calc(100dvh - 72px);
+    overflow: auto;
+    box-shadow: 0 15px 20px #0001;
+  }
+  .main-nav.is-open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 25px;
+  }
+  .main-nav a {
+    padding: 10px;
+    min-height: 46px;
+    font-size: 14px;
+  }
+  .header-controls {
+    margin-left: auto;
+    align-items: center;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  .wordmark-name {
+    display: block;
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    width: calc(100% - 40px);
+  }
+  .section {
+    padding-block: 48px;
+  }
+  .section-heading h2 {
+    font-size: 27px;
+  }
+  .section-heading {
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .header-inner {
+    width: calc(100% - 40px);
+    min-height: 64px;
+  }
+  .main-nav {
+    top: 100%;
+  }
+  .motion-toggle {
+    height: 44px;
+    width: 44px;
+  }
+  .wordmark-name {
+    font-size: 11px;
+  }
+  .eyebrow {
+    font-size: 12px;
+  }
+  .work-intro {
+    padding-top: 28px;
+  }
+  .work-intro h1 {
+    font-size: 32px;
+  }
+  .work-intro > div > p,
+  .library-intro {
+    font-size: 15px;
+  }
+  .work-jumps {
+    display: grid;
+    gap: 6px;
+  }
+  .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+  .workflow-disclosure summary > span {
+    float: none;
+    display: block;
+    margin-top: 5px;
+  }
+  .search-field {
+    width: 100%;
+    max-width: none;
+  }
+  .player-toolbar {
+    flex-wrap: wrap;
+  }
+  .library-grid {
+    grid-template-columns: 1fr;
+  }
+  .experience-row summary {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .experience-row summary > span:first-child {
+    width: 100%;
+  }
+  .experience-row summary .experience-period {
+    margin-left: 0;
+    order: 1;
+  }
+  .experience-row summary > svg {
+    margin-left: auto;
+  }
+  .contact-email {
+    font-size: 14px;
+  }
+  .site-footer {
+    gap: 18px;
+  }
+}

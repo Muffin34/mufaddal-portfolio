@@ -22,11 +22,11 @@ collections:
         format: "json"
         fields:
           - { label: "Profile Image URL", name: "profileImage", widget: "string", hint: "Paste an image URL. You can upload files from the Media tab and copy the uploaded path." }
-          - { label: "Resume URL", name: "resumeUrl", widget: "string", hint: "Dropbox links should usually end with dl=1 for direct download." }
+          - { label: "Resume URL", name: "resumeUrl", widget: "string", hint: "Use an uploaded PDF path such as /uploads/mufaddal-kachwala-resume.pdf, or a Dropbox link ending in dl=1." }
           - { label: "Contact Email", name: "contactEmail", widget: "string" }
           - { label: "Linktree URL", name: "linktreeUrl", widget: "string" }
           - { label: "Availability Badge Text", name: "availabilityText", widget: "string" }
-          - { label: "Showreel YouTube Video ID", name: "showreelVideoId", widget: "string", hint: "Use the YouTube ID for the hero showreel thumbnail." }
+          - { name: "showreelVideoId", widget: "hidden", required: false }
           - { label: "Available For Chips", name: "availabilityFor", widget: "list", collapsed: true, field: { label: "Availability Item", name: "item", widget: "string" } }
           - label: "Hero Section"
             name: "hero"
@@ -44,13 +44,14 @@ collections:
             minimize_collapsed: true
             summary: "{{fields.value}} - {{fields.label}}"
             fields:
-              - { label: "Number / Value", name: "value", widget: "string", hint: "Example: 100M+, 50%, 300+" }
+              - { label: "Number / Value", name: "value", widget: "string", hint: "Use a confirmed figure such as 6+, 30+ or 300+. Avoid unsupported performance percentages." }
               - { label: "Label", name: "label", widget: "string" }
-          - label: "Premium SaaS Spotlight"
+          - label: "Product Film Bookmark"
             name: "saasSpotlight"
             widget: "object"
+            collapsed: true
             summary: "{{fields.title}}"
-            hint: "Use this for a high-end product / SaaS motion piece that should be featured near the top of the homepage."
+            hint: "Edit the featured film in Selected Work Cards. Only the video ID here is used to target the product film link in your resume. Other fields are kept for the earlier layout."
             fields:
               - { label: "Small Label", name: "eyebrow", widget: "string" }
               - { label: "Section Title", name: "title", widget: "string" }
@@ -79,6 +80,27 @@ collections:
                   - { label: "Category", name: "category", widget: "string" }
                   - { label: "Brief", name: "brief", widget: "text" }
                   - { label: "Official Winner Page URL", name: "url", widget: "string" }
+          - label: "Hands-on Capabilities & Workflow"
+            name: "capabilitiesSection"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Capabilities"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Tools", name: "tools", widget: "string" }
+              - label: "Production Workflow"
+                name: "workflow"
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Stage", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
           - label: "Leadership & Production Ownership"
             name: "leadershipSection"
             widget: "object"
@@ -126,7 +148,7 @@ collections:
               - { label: "Small Label", name: "eyebrow", widget: "string" }
               - { label: "Section Title", name: "title", widget: "string" }
               - { label: "Section Description", name: "description", widget: "text" }
-              - { label: "Employer Fit Pitch", name: "employerPitch", widget: "text", hint: "Use this to connect CGI work to the exact employer or industry you are targeting." }
+              - { label: "Supporting Context", name: "employerPitch", widget: "text", hint: "Keep this broadly relevant to product teams, without naming a prospective employer." }
               - { label: "Production Highlights", name: "productionHighlights", widget: "list", collapsed: true, field: { label: "Highlight", name: "highlight", widget: "string" } }
               - label: "CGI Cases"
                 name: "cases"
@@ -180,6 +202,7 @@ collections:
               - { label: "Role / Title", name: "title", widget: "string" }
               - { label: "Company", name: "company", widget: "string" }
               - { label: "Period", name: "period", widget: "string", hint: "Example: 2024 - Present" }
+              - { label: "Engagement Type", name: "engagement", widget: "string", required: false, hint: "For example: Contract engagement, renewed annually." }
               - { label: "Accent Color", name: "color", widget: "color", default: "#3c6e71" }
               - { label: "Highlights", name: "highlights", widget: "list", collapsed: true, field: { label: "Highlight", name: "highlight", widget: "string" } }
           - { label: "Core Skills", name: "coreSkills", widget: "list", collapsed: true, field: { label: "Skill", name: "skill", widget: "string" } }
@@ -245,8 +268,9 @@ collections:
               - { label: "Preview Screenshot", name: "image", widget: "image", choose_url: true }
               - { label: "Screenshot Description", name: "imageAlt", widget: "string" }
               - { label: "Project Brief", name: "description", widget: "text", hint: "Describe the learning experience. Include only confirmed contributions and outcomes." }
+              - { label: "Homepage Contribution", name: "contribution", widget: "text", required: false, hint: "Summarize what you personally created for this demo." }
               - { label: "Highlights", name: "highlights", widget: "list", field: { label: "Highlight", name: "highlight", widget: "string" } }
-          - { label: "Broadcast / Promo Placeholder Copy", name: "promoIntro", widget: "text", hint: "This is a future-work placeholder until real broadcast/promo videos are uploaded." }
+          - { label: "Broadcast / Promo Introduction", name: "promoIntro", widget: "text", hint: "Describe the broadcast, promo and product films below." }
           - label: "Featured Case Studies"
             name: "caseStudies"
             widget: "list"
@@ -283,7 +307,7 @@ collections:
             collapsed: true
             minimize_collapsed: true
             summary: "{{fields.title}}"
-            hint: "Future section only. Leave empty until you upload true broadcast, promo, reel, or campaign work."
+            hint: "Add product films, broadcast, promo, reel or campaign work here. Keep course films in E-Learning Videos."
             fields:
               - { label: "YouTube Video ID", name: "id", widget: "string", hint: "Paste only the ID from the YouTube URL." }
               - { label: "Video Title", name: "title", widget: "string" }

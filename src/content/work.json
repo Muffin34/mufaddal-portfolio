@@ -6,7 +6,8 @@
     "url": "https://beamish-narwhal-799130.netlify.app/",
     "image": "/uploads/hostile-fire-events-preview.jpg",
     "imageAlt": "Hostile Fire Events course opening screen with Start course and the Watch the scene, Make the call, and Learn from it stages",
-    "description": "I shaped the story, visuals and sound for this interactive learning prototype. My contribution covered creative production and UI design, not software development.",
+    "description": "An interactive course where learners watch a scene, make a decision and see the outcome. I handled creative production and UI design, not software development.",
+    "contribution": "I wrote the script, storyboarded and generated shots, designed the UI and produced the voiceover, video and visual effects.",
     "highlights": [
       "Story & pre-production: scripting, storyboards and narrative development.",
       "Production: shot creation, Gen AI visuals, voiceover, video and UI design.",
@@ -48,50 +49,49 @@
     {
       "step": "01",
       "title": "Client Brief",
-      "description": "Received a comprehensive brief for a vast e-learning platform spanning 30+ modules. Analysed scope, audience, and learning objectives to define the creative direction.",
+      "description": "I reviewed the brief and identified what learners needed to understand in each module.",
       "color": "#3c6e71"
     },
     {
       "step": "02",
       "title": "Storyboard & Pre-Production",
-      "description": "Developed detailed storyboards with sketches, prepared audio mixes, and created character sheets and environment design documents to align the entire team.",
+      "description": "I sketched the storyboards and prepared an audio track to set the timing for each shot.",
       "color": "#284b63"
     },
     {
       "step": "03",
       "title": "Gen AI Asset Generation",
-      "description": "Used a robust Gen AI workflow to create production-grade stills, image mixes, and visual assets that could be shaped into consistent motion sequences.",
-      "color": "#3c6e71",
-      "badge": "100% AI Generated"
+      "description": "I generated and combined stills, matching characters and settings from one shot to the next.",
+      "color": "#3c6e71"
     },
     {
       "step": "04",
       "title": "Motion Graphics & Animation",
-      "description": "Assembled and animated all assets using the Adobe Suite - After Effects for motion graphics, Illustrator for vector elements, and Photoshop for compositing.",
+      "description": "I composited the artwork in Photoshop and animated the graphics in After Effects.",
       "color": "#284b63"
     },
     {
       "step": "05",
       "title": "Story Assembly",
-      "description": "Assembled all elements based on the story plot with deliberate creative decisions - pacing, transitions, visual hierarchy, and narrative flow were all carefully considered.",
+      "description": "I edited the sequence around the narration, leaving time to read key points on screen.",
       "color": "#3c6e71"
     },
     {
       "step": "06",
       "title": "Sound Design & SFX",
-      "description": "Added a comprehensive layer of SFX with detailed sound design in Premiere Pro - ambient audio, motion sound effects, and voice-over sync were all carefully crafted.",
+      "description": "I synced voiceover, music and sound effects in Premiere Pro.",
       "color": "#284b63"
     },
     {
       "step": "07",
       "title": "QA & Client Delivery",
-      "description": "Conducted multiple rounds of quality assurance - reviewing pacing, audio sync, visual consistency, and client feedback loops - before final delivery.",
+      "description": "I resolved review notes and checked pacing, visual consistency and audio sync before delivery.",
       "color": "#3c6e71"
     }
   ],
   "elearningCategories": ["All", "E-Learning", "Communication", "Course Intro"],
-  "elearningIntro": "A complete end-to-end production of an AI e-learning course ecosystem spanning 30+ modules and intro videos, led through a robust Gen AI workflow, motion graphics production, audio treatment, SFX, QA, and stakeholder-ready delivery.",
-  "promoIntro": "SaaS product motion, broadcast, promo, reel, and campaign video work built for fast-moving product, brand, media, and social delivery.",
+  "elearningIntro": "Course intros and playbook films for a larger six-hour learning experience spanning 30+ modules. My work combines storyboards, Gen AI visuals, After Effects motion, editing, sound and final QA.",
+  "promoIntro": "Product films, broadcast graphics and campaign edits, from interface animation to short promotional spots.",
   "caseStudies": [
     {
       "label": "Case Study 01",

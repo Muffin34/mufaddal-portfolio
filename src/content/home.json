@@ -11,27 +11,27 @@
     "Character Animation",
     "Compositing & VFX"
   ],
-  "resumeUrl": "https://www.dropbox.com/scl/fi/zzd1m2u1hf30asxbekkoc/Mufaddal_Kachwala_Resume_V3-copy.pdf?rlkey=23bflykqtors7s7ugzl9p09bx&st=6pmg7wyk&dl=1",
+  "resumeUrl": "/uploads/mufaddal-kachwala-resume.pdf",
   "metrics": [
     {
       "value": "6+",
-      "label": "Years across motion, product storytelling and video systems"
+      "label": "Years in motion"
     },
     {
-      "value": "50%",
-      "label": "Faster delivery through repeatable motion workflows"
+      "value": "30+",
+      "label": "Learning modules"
     },
     {
       "value": "300+",
-      "label": "Motion, learning and brand assets produced"
+      "label": "Videos produced"
     },
     {
       "value": "10+",
-      "label": "Creative team members led"
+      "label": "Creatives led"
     }
   ],
   "saasSpotlight": {
-    "eyebrow": "Premium SaaS motion spotlight",
+    "eyebrow": "Product motion",
     "title": "TB365 Product Motion Film",
     "videoId": "_0aeCMkb_dk",
     "description": "A SaaS-style product film for TB365, bringing the story into focus through considered pacing, interface-led motion and a precise visual rhythm.",
@@ -45,30 +45,30 @@
     ]
   },
   "awardsSection": {
-    "eyebrow": "Award recognition",
-    "title": "Two 2026 Telly Award wins for Gen AI-driven education work.",
-    "description": "Recognized in the Telly Awards Non-Broadcast category for Craft - Use of Generative AI, highlighting education-focused motion work built around learner motivation, syllabus strategy, and production-quality delivery.",
+    "eyebrow": "2026 Telly Awards",
+    "title": "Two Telly Awards for AI in education.",
+    "description": "I worked on both films in the Maximizing Your Education series. Our team earned recognition for using generative AI to help students find their purpose and make practical use of a syllabus.",
     "awards": [
       {
         "title": "Maximizing Your Education: Finding Your Purpose",
         "year": "2026 Telly Awards",
         "category": "Non-Broadcast / Craft - Use of Generative AI",
-        "brief": "An education-focused motion piece designed to help learners connect their study journey to purpose, clarity, and personal motivation.",
+        "brief": "A short film that asks students to connect their studies to a personal goal.",
         "url": "https://www.tellyawards.com/winners/2026/non-broadcast/craft-use-of-generative-ai/maximizing-your-education-finding-your-purpose/359585/"
       },
       {
         "title": "Maximizing Your Education: Making the Syllabus Your Superpower",
         "year": "2026 Telly Awards",
         "category": "Non-Broadcast / Craft - Use of Generative AI",
-        "brief": "A course module built to make syllabus planning feel practical and empowering through Gen AI-assisted visuals, motion graphics, audio, SFX, final edit, and QA.",
+        "brief": "A practical guide to turning a course syllabus into a plan for the semester.",
         "url": "https://www.tellyawards.com/winners/2026/non-broadcast/craft-use-of-generative-ai/maximizing-your-education-making-the-syllabus-your-superpower/359533/"
       }
     ]
   },
   "cgiSection": {
-    "eyebrow": "CGI & 3D production",
-    "title": "CGI systems for brands scaling product media in-house.",
-    "description": "A focused look at product CGI, ecommerce rendering and media-library workflows for teams that need consistent visuals, faster campaign assets and stronger internal production systems.",
+    "eyebrow": "Supporting craft",
+    "title": "CGI & product visualization.",
+    "description": "Product detail, material realism and repeatable workflows across luxury, automotive and ecommerce.",
     "employerPitch": "This work shows the practical bridge between craft and production: product modeling, material accuracy, look development, rendering, post-processing, QA and reusable asset systems for ecommerce, launch campaigns and brand storytelling.",
     "productionHighlights": [
       "Soft-material and furniture rendering experience for product-led ecommerce visuals",
@@ -195,73 +195,63 @@
   "selectedWorks": [
     {
       "videoId": "_0aeCMkb_dk",
-      "title": "TB365 SaaS Product Motion Film",
-      "result": "A product story told through interface-led motion, precise transitions and a considered edit.",
+      "title": "TB365 product motion film",
+      "result": "A product film that uses the TB365 interface to tell the story, one interaction at a time.",
       "client": "TB365 / product SaaS motion",
-      "role": "Motion lead, edit owner and final QA",
-      "tools": "After Effects, Premiere Pro, Product Motion, Audio Polish",
+      "role": "I animated the interface, timed the transitions to sound and edited the final film.",
+      "tools": "After Effects, Premiere Pro",
       "tags": [
-        "SaaS Motion",
+        "Product motion",
         "Premium Product Film",
         "B2B Storytelling"
       ]
     },
     {
       "videoId": "Aly-VuR2HVo",
-      "title": "Course Intro for Product-Led Learning",
-      "result": "Intro film designed to clarify the story, set learner expectations and make a larger training module feel easy to enter and continue.",
+      "title": "AI e-learning course intro",
+      "result": "A short introduction that gives learners a reason to start a six-hour course.",
       "client": "AI learning / product education",
-      "role": "Motion lead, editor and project owner",
-      "tools": "After Effects, Premiere Pro, Gen AI workflow, SFX",
+      "role": "I storyboarded the sequence, directed the Gen AI visuals and finished the animation, edit and sound.",
+      "tools": "After Effects, Premiere Pro, Gen AI workflow",
       "tags": [
-        "Product Storytelling",
+        "AI learning",
         "Course Intro",
         "Project Ownership"
       ]
-    },
-    {
-      "videoId": "eFreA9l4aW8",
-      "title": "Learning Playbook Preview",
-      "result": "Preview module created to sell the value of a larger six-hour learning experience through clear pacing, guided narrative, audio polish and final QA.",
-      "client": "AI learning / internal enablement",
-      "role": "Production pipeline owner and motion lead",
-      "tools": "After Effects, Premiere Pro, Gen AI workflow, Audio Mix",
-      "tags": [
-        "Enablement Video",
-        "Delivery QA",
-        "Workflow System"
-      ]
     }
   ],
-  "availabilityText": "Available for new projects",
+  "availabilityText": "Open to work",
+  "capabilitiesSection": {
+    "title": "How I use AI in motion design",
+    "description": "I start with the story. Generative AI helps me explore shots, while animation, editing and sound shape what the audience sees and hears.",
+    "items": [
+      { "title": "Storyboards & motion", "description": "I break the script into shots, then use type, illustration and interface animation to guide the viewer's attention.", "tools": "After Effects, Illustrator, Figma" },
+      { "title": "AI visuals & compositing", "description": "I generate stills and shots from the storyboard, select the strongest takes and composite them for continuity across scenes.", "tools": "Gen AI workflow, Photoshop, After Effects" },
+      { "title": "Editing & sound", "description": "I cut to the voiceover, time movement to music and sound effects, then check pacing and audio sync before export.", "tools": "Premiere Pro, After Effects" }
+    ],
+    "workflow": [
+      { "title": "Define the story", "description": "Brief, audience, script and storyboard." },
+      { "title": "Build the visuals", "description": "Art direction, Gen AI assets and shot development." },
+      { "title": "Make it move", "description": "Animation, compositing, edit and sound." },
+      { "title": "Polish & deliver", "description": "Feedback, consistency checks, QA and exports." }
+    ]
+  },
   "leadershipSection": {
     "eyebrow": "Why teams hire me",
-    "title": "I reduce creative risk by owning motion from brief to shipped asset.",
-    "description": "Across product, learning and brand work, I turn the brief into a clear production plan. I lead creative teams, develop the visual story, build repeatable workflows and stay close to the details through feedback, sound, final edit and delivery.",
+    "title": "Hands-on designer. Experienced team lead.",
+    "description": "At FireWalker Apps, I design and animate alongside the team I lead. My job is to make the story clear in each shot and keep the same visual language across an entire series.",
     "strengths": [
       {
-        "title": "Motion Leadership",
-        "description": "Led and coordinated a 10+ person creative team across design, animation, editing, audio, SFX and delivery tasks."
+        "title": "Team leadership",
+        "description": "I coordinate 10+ creatives across design, animation, editing and sound."
       },
       {
-        "title": "Product Storytelling",
-        "description": "Turn product, learning and brand briefs into clear narratives, visual flows, storyboards and motion-ready execution plans."
+        "title": "Production planning",
+        "description": "I build reusable templates and plan the handoffs between artists, editors and reviewers."
       },
       {
-        "title": "Pipeline Ownership",
-        "description": "Built repeatable workflows for Gen AI visuals, motion graphics, audio prep, edit reviews, final QA and handoff."
-      },
-      {
-        "title": "Stakeholder Delivery",
-        "description": "Managed feedback loops, quality checks, consistency standards and final exports so teams could ship reliably."
-      },
-      {
-        "title": "Production Velocity",
-        "description": "Improved delivery speed by building reusable structures, review checkpoints and AI-assisted production workflows."
-      },
-      {
-        "title": "Quality Control",
-        "description": "Own final checks across pacing, audio sync, visual consistency, export settings and stakeholder-ready delivery."
+        "title": "Reviews & delivery",
+        "description": "I turn stakeholder feedback into specific revisions and check the final picture, sound and exports."
       }
     ]
   },
@@ -286,31 +276,32 @@
       "period": "2024 - Present",
       "color": "#3c6e71",
       "highlights": [
-        "Lead a 10+ person creative team across motion design, editing, audio, SFX and delivery",
-        "Built repeatable production workflows that improved delivery speed by 40-50%",
-        "Translate SaaS, learning and brand briefs into storyboards, motion systems and stakeholder-ready assets",
-        "Integrated Gen AI workflows into production while keeping creative direction, QA and final delivery human-led"
+        "Design storyboards, animation and product explainers for learning, SaaS and brand teams",
+        "Integrated Gen AI visuals into production with checks for brand consistency and shot continuity",
+        "Lead 10+ creatives across animation, editing and sound, from project planning to delivery",
+        "Built reusable motion templates and review workflows for recurring projects"
       ]
     },
     {
       "title": "Motion Graphics Lead - Head of Production",
       "company": "Thinketh Media",
       "period": "2020 - 2024",
+      "engagement": "Contract engagement, renewed annually",
       "color": "#284b63",
       "highlights": [
         "Led motion design and production for a YouTube network with 2.6M+ subscribers",
-        "Delivered 300+ explainer and branded videos with strong retention-focused pacing",
-        "Built internal motion pipelines, reusable animation structures and review workflows",
+        "Delivered 300+ explainer videos and Shorts, shaping the pacing for each format",
+        "Built reusable animation libraries and review workflows for short and long-form content",
         "Managed creative execution from concept and storyboard through edit, sound, QA and final delivery"
       ]
     },
     {
       "title": "Associate Process Manager - AR Motion",
-      "company": "Eclerx Digital - CLX Europe",
+      "company": "eClerx Digital - CLX Europe",
       "period": "2021 - 2022",
       "color": "#3c6e71",
       "highlights": [
-        "Managed AR product animation pipeline from CAD to visualization",
+        "Managed AR product animation from CAD models to textured, real-time visualizations",
         "Handled global brand clients across broadcast and digital"
       ]
     },
@@ -357,10 +348,10 @@
     "Remote or hybrid teams"
   ],
   "contactCard": {
-    "title": "Let's Create Something Amazing",
+    "title": "Let's talk about your next project.",
     "description": "I'm always interested in hearing about new projects and opportunities. Feel free to reach out!"
   },
-  "profileImage": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663337111918/pLuikIytoYbgSzMX.webp",
+  "profileImage": "/home/img/portrait.jpg",
   "aiTools": [
     "Gen AI Video Workflows",
     "Prompt Direction",
@@ -378,14 +369,14 @@
   "hero": {
     "line1": "Mufaddal",
     "line2": "Kachwala",
-    "highlight": "Senior Motion Designer & Creative Team Lead",
-    "body": "6 years leading motion design for SaaS, AI learning and brand teams, owning it from brief to final delivery."
+    "highlight": "Senior AI-Powered Motion Graphics Designer",
+    "body": "I make product films, e-learning videos and brand promos with motion design, Gen AI visuals, editing and sound."
   },
   "contactEmail": "mufaddal244.mk@gmail.com",
   "clientsSection": {
     "eyebrow": "Client work",
-    "title": "Brand motion built for teams people already trust.",
-    "description": "A selection of client and brand work across fintech, consumer products, learning, commerce, SaaS, and broadcast-ready campaigns.",
+    "title": "Brand experience",
+    "description": "Across in-house, agency and contract work.",
     "clients": [
       {
         "name": "Troovy",

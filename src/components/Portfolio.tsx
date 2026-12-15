@@ -4,6 +4,8 @@ import {
   ArrowUpRight,
   ArrowRight,
   Download,
+  House,
+  Trophy,
   Menu,
   X,
   Play,
@@ -23,20 +25,44 @@ export type Film = { id: string; title: string };
 export function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
-  const [motionPaused, setMotionPaused] = useState(
-    () => localStorage.getItem("portfolio-motion") === "paused",
-  );
+  const menuButton = useRef<HTMLButtonElement>(null);
+  const firstMenuLink = useRef<HTMLAnchorElement>(null);
+  useEffect(() => {
+    if (open) firstMenuLink.current?.focus();
+  }, [open]);
+  const [motionPaused, setMotionPaused] = useState(() => {
+    try {
+      return window.localStorage.getItem("portfolio-motion") === "paused";
+    } catch {
+      return false;
+    }
+  });
   useEffect(() => {
     document.documentElement.dataset.motion = motionPaused
       ? "paused"
       : "running";
-    localStorage.setItem(
-      "portfolio-motion",
-      motionPaused ? "paused" : "running",
-    );
+    try {
+      localStorage.setItem(
+        "portfolio-motion",
+        motionPaused ? "paused" : "running",
+      );
+    } catch {
+      /* Motion controls also work when browser storage is unavailable. */
+    }
   }, [motionPaused]);
   return (
-    <header className="site-header">
+    <header
+      className="site-header"
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+      }}
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && open) {
+          setOpen(false);
+          menuButton.current?.focus();
+        }
+      }}
+    >
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -44,7 +70,8 @@ export function Header() {
         <Link
           to="/"
           className="wordmark"
-          aria-label="Mufaddal Kachwala home"
+          aria-label="Go to homepage"
+          title="Mufaddal Kachwala home"
           onClick={() => {
             setOpen(false);
             if (location.pathname === "/") window.scrollTo({ top: 0 });
@@ -53,10 +80,8 @@ export function Header() {
           <span className="monogram">
             MK<span>.</span>
           </span>
-          <span className="wordmark-name">
-            Mufaddal
-            <br />
-            Kachwala
+          <span className="home-label">
+            <House size={16} aria-hidden="true" /> Home
           </span>
         </Link>
         <nav
@@ -65,6 +90,7 @@ export function Header() {
           id="main-navigation"
         >
           <Link
+            ref={firstMenuLink}
             to="/work"
             onClick={() => setOpen(false)}
             aria-current={location.pathname === "/work" ? "page" : undefined}
@@ -74,17 +100,21 @@ export function Header() {
           <Link to="/#cgi" onClick={() => setOpen(false)}>
             CGI
           </Link>
+          <Link to="/#capabilities" onClick={() => setOpen(false)}>
+            Skills
+          </Link>
           <Link
             to="/#awards"
             className="gold-link"
             onClick={() => setOpen(false)}
           >
-            Awards <span>02</span>
+            <Trophy size={16} aria-hidden="true" /> Awards
           </Link>
           <Link to="/#about" onClick={() => setOpen(false)}>
             About
           </Link>
           <a
+            download
             href={content.resumeUrl}
             target="_blank"
             rel="noreferrer"
@@ -97,7 +127,7 @@ export function Header() {
             className="nav-contact"
             onClick={() => setOpen(false)}
           >
-            Let's talk <ArrowUpRight size={16} />
+            Contact <ArrowUpRight size={16} />
           </Link>
         </nav>
         <div className="header-controls">
@@ -115,6 +145,7 @@ export function Header() {
             {motionPaused ? <Sparkles size={17} /> : <Pause size={17} />}
           </button>
           <button
+            ref={menuButton}
             className="icon-button menu-toggle"
             aria-label={open ? "Close navigation" : "Open navigation"}
             aria-controls="main-navigation"
@@ -135,7 +166,7 @@ export function Footer() {
       <Link to="/" className="monogram" aria-label="Home">
         MK<span>.</span>
       </Link>
-      <p>Motion. Meaning. Momentum.</p>
+      <p>Motion design. Gen AI. Storytelling.</p>
       <span>&copy; {new Date().getFullYear()} Mufaddal Kachwala</span>
       <a href={content.linktreeUrl} target="_blank" rel="noreferrer">
         Elsewhere <ArrowUpRight size={14} />
@@ -145,22 +176,18 @@ export function Footer() {
 }
 
 export function SectionHeading({
-  number,
   label,
   title,
   children,
 }: {
-  number: string;
-  label: string;
+  label?: string;
   title: string;
   children?: ReactNode;
 }) {
   return (
     <div className="section-heading">
       <div>
-        <p className="eyebrow">
-          <span>{number}</span> {label}
-        </p>
+        {label && <p className="eyebrow">{label}</p>}
         <h2>{title}</h2>
       </div>
       {children}
@@ -182,7 +209,9 @@ export function Thumbnail({
       src={
         id === "_0aeCMkb_dk"
           ? "/uploads/tb365-poster.jpg"
-          : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+          : id === "Aly-VuR2HVo"
+            ? "/home/img/course-intro.jpg"
+            : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
       }
       alt={title}
       loading={eager ? "eager" : "lazy"}

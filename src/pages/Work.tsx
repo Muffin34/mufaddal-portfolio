@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowDown, Search, Award } from "lucide-react";
+import { Search, Award } from "lucide-react";
 import { Link } from "react-router-dom";
 import work from "../content/work.json";
 import InteractiveDemo from "../components/InteractiveDemo";
@@ -29,26 +29,15 @@ export default function Work() {
       <Header />
       <main id="main">
         <section className="work-intro wrap">
-          <p className="eyebrow">The work library</p>
-          <h1>
-            Ideas, in motion<span>.</span>
-          </h1>
-          <div>
-            <p>
-              Product stories. Learning journeys. Brand moments.
-              <br />Films and interactive experiences, from story to delivery.
-            </p>
-            <a
-              className="round-link"
-              href="#learning"
-              aria-label="Browse learning projects"
-            >
-              <ArrowDown />
-            </a>
-          </div>
+          <p className="eyebrow">Mufaddal Kachwala / Portfolio</p>
+          <h1>Motion design & AI production</h1>
           <nav className="work-jumps" aria-label="Work sections">
             <a href="#learning">
-              AI learning <span>{work.elearningVideos.length} films{work.interactiveDemo?.enabled ? " + 1 demo" : ""}</span>
+              AI learning{" "}
+              <span>
+                {work.elearningVideos.length} films
+                {work.interactiveDemo?.enabled ? " + 1 demo" : ""}
+              </span>
             </a>
             <a href="#broadcast">
               Broadcast & promo videos <span>{work.promoVideos.length}</span>
@@ -57,13 +46,9 @@ export default function Work() {
           </nav>
         </section>
         <section id="learning" className="section wrap work-section">
-          <SectionHeading
-            number="01"
-            label="AI learning"
-            title="A story for every learner."
-          >
+          <SectionHeading title="AI learning">
             <Link to="/#awards" className="award-inline">
-              <Award size={18} /> 2 Telly Award-winning pieces
+              <Award size={18} /> Work on 2 Telly Award-winning projects
             </Link>
           </SectionHeading>
           <InteractiveDemo demo={work.interactiveDemo} />
@@ -144,9 +129,8 @@ export default function Work() {
         <section id="broadcast" className="section broadcast-band">
           <div className="wrap">
             <SectionHeading
-              number="02"
-              label="Broadcast & promo videos"
-              title="Made for the moment."
+              label="Product, brand & broadcast"
+              title="Broadcast & promo videos"
             />
             <p className="library-intro">{work.promoIntro}</p>
             <div className="library-grid">
@@ -164,11 +148,7 @@ export default function Work() {
           </div>
         </section>
         <section className="work-cta wrap">
-          <h2>
-            Your next story
-            <br />
-            starts here.
-          </h2>
+          <h2>Have a role or project in mind?</h2>
           <TextLink to="/#contact">Let's talk about it</TextLink>
         </section>
       </main>

@@ -11,6 +11,7 @@ type Demo = {
   image: string;
   imageAlt: string;
   description: string;
+  contribution?: string;
   highlights: string[];
 };
 
@@ -38,7 +39,9 @@ export function DemoViewer({
       </div>
       {!loaded && (
         <p className="demo-load-status" role="status">
-          {!slow && <LoaderCircle size={16} className="spin" aria-hidden="true" />}
+          {!slow && (
+            <LoaderCircle size={16} className="spin" aria-hidden="true" />
+          )}
           {slow
             ? "Taking longer than expected. You can open the demo in a new tab."
             : "Loading course..."}
@@ -58,7 +61,13 @@ export function DemoViewer({
   );
 }
 
-export default function InteractiveDemo({ demo }: { demo?: Demo }) {
+export default function InteractiveDemo({
+  demo,
+  compact = false,
+}: {
+  demo?: Demo;
+  compact?: boolean;
+}) {
   const [open, setOpen] = useState(false);
   if (!demo?.enabled) return null;
   // CMS links can change; only embed secure, credential-free web addresses.
@@ -70,16 +79,25 @@ export default function InteractiveDemo({ demo }: { demo?: Demo }) {
   }
 
   return (
-    <article className="interactive-demo" id="interactive-demo" aria-labelledby="demo-title">
+    <article
+      className={compact ? "interactive-demo demo-card" : "interactive-demo"}
+      id="interactive-demo"
+      aria-labelledby="demo-title"
+    >
       <button
         className="demo-preview"
         onClick={() => setOpen(true)}
         aria-label={`Preview ${demo.title}`}
         aria-haspopup="dialog"
       >
-        <img src={demo.image} alt={demo.imageAlt} loading="lazy" decoding="async" />
+        <img
+          src={demo.image}
+          alt={demo.imageAlt}
+          loading={compact ? "eager" : "lazy"}
+          decoding="async"
+        />
         <span className="demo-preview-caption">
-          <span>Explore the experience</span>
+          <span>Preview interactive demo</span>
           <Expand size={18} aria-hidden="true" />
         </span>
       </button>
@@ -87,16 +105,36 @@ export default function InteractiveDemo({ demo }: { demo?: Demo }) {
         <p className="demo-label">{demo.label}</p>
         <h3 id="demo-title">{demo.title}</h3>
         <p>{demo.description}</p>
-        <ul className="demo-highlights">
-          {demo.highlights.map((highlight) => (
-            <li key={highlight}><Check size={16} aria-hidden="true" />{highlight}</li>
-          ))}
-        </ul>
+        {!compact && (
+          <ul className="demo-highlights">
+            {demo.highlights.map((highlight) => (
+              <li key={highlight}>
+                <Check size={16} aria-hidden="true" />
+                {highlight}
+              </li>
+            ))}
+          </ul>
+        )}
+        {compact && demo.contribution && (
+          <div className="contribution">
+            <h4>My contribution</h4>
+            <p>{demo.contribution}</p>
+          </div>
+        )}
         <div className="demo-actions">
-          <button className="button" onClick={() => setOpen(true)} aria-haspopup="dialog">
+          <button
+            className="button"
+            onClick={() => setOpen(true)}
+            aria-haspopup="dialog"
+          >
             Launch demo <Expand size={17} aria-hidden="true" />
           </button>
-          <a className="text-link" href={demo.url} target="_blank" rel="noopener noreferrer">
+          <a
+            className="text-link"
+            href={demo.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Open in new tab <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>

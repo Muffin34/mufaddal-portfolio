@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import { Home as HomeIcon } from "lucide-react";
 import {
   BrowserRouter,
   Link,
@@ -8,51 +7,26 @@ import {
   useLocation,
 } from "react-router-dom";
 import Work from "./pages/Work";
+import Home from "./pages/Home";
+import { Header } from "./components/Portfolio";
 
 function RoutePosition() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
   useEffect(() => {
     document.title =
       pathname === "/work"
         ? "Selected Work | Mufaddal Kachwala"
-        : "Mufaddal Kachwala | Motion Designer & Creative Lead";
+        : "Mufaddal Kachwala | Senior AI-Powered Motion Graphics Designer";
     if (hash) {
-      const target = document.getElementById(hash.slice(1));
+      const aliases: Record<string, string> = {
+        "#top": "main",
+        "#work": "selected-work",
+        "#spotlight": "product-motion",
+      };
+      const target = document.getElementById(aliases[hash] ?? hash.slice(1));
       target?.scrollIntoView({ behavior: "instant" });
     } else window.scrollTo({ top: 0, behavior: "instant" });
-  }, [pathname, hash]);
-  return null;
-}
-
-function GlobalHomeShortcut() {
-  const location = useLocation();
-
-  function handleClick() {
-    if (location.pathname === "/") {
-      window.scrollTo({ top: 0 });
-    }
-  }
-
-  return (
-    <Link
-      to="/"
-      className="global-home-shortcut"
-      aria-label="Go to homepage"
-      onClick={handleClick}
-    >
-      <HomeIcon size={17} aria-hidden="true" />
-      <span>Home</span>
-    </Link>
-  );
-}
-
-// The home page is now the static motion site in public/index.html.
-// Any in-app link to "/" (or "/#section") does a full page load so it reaches that page.
-function NewHome() {
-  const { hash } = useLocation();
-  useEffect(() => {
-    window.location.assign("/" + hash);
-  }, [hash]);
+  }, [pathname, hash, key]);
   return null;
 }
 
@@ -60,11 +34,33 @@ export default function App() {
   return (
     <BrowserRouter>
       <RoutePosition />
-      <GlobalHomeShortcut />
       <Routes>
-        <Route path="/" element={<NewHome />} />
+        <Route path="/" element={<Home />} />
         <Route path="/work" element={<Work />} />
+        <Route path="/app.html" element={<Home />} />
+        <Route path="/index.html" element={<Home />} />
+        <Route
+          path="*"
+          element={
+            <>
+              <Header />
+              <NotFound />
+            </>
+          }
+        />
       </Routes>
     </BrowserRouter>
+  );
+}
+
+function NotFound() {
+  return (
+    <main className="wrap section" id="main">
+      <h1>Page not found</h1>
+      <p>This page may have moved.</p>
+      <Link className="text-link" to="/">
+        Back to home
+      </Link>
+    </main>
   );
 }
